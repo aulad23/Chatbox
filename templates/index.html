@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Chatbox</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+  <!-- Highlight.js for code syntax highlighting -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <h2>
+        <div class="logo-icon">✦</div>
+        AI Chat
+      </h2>
+    </div>
+    <button class="new-chat-btn" id="newChatBtn">
+      <span>＋</span> New Chat
+    </button>
+    <div class="history-list" id="historyList"></div>
+    <div class="sidebar-footer">
+      <button class="theme-toggle" id="themeToggle">
+        <span>🌙</span><span>Dark Mode</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Main area -->
+  <main class="main">
+    <header class="chat-header">
+      <div>
+        <div class="chat-header-title">Claude AI Assistant</div>
+        <div class="chat-header-subtitle">Online — Ready to help</div>
+      </div>
+    </header>
+
+    <!-- Welcome screen -->
+    <div class="welcome" id="welcome">
+      <div class="welcome-icon">✦</div>
+      <h1>How can I help you?</h1>
+      <p>I can write code, solve problems, explain concepts, and much more. Ask me anything!</p>
+      <div class="suggestion-chips">
+        <div class="chip">Write a Python function to sort a list</div>
+        <div class="chip">Explain how machine learning works</div>
+        <div class="chip">Fix a bug in my JavaScript code</div>
+        <div class="chip">Write a REST API with Flask</div>
+        <div class="chip">What is recursion? Give an example</div>
+        <div class="chip">Help me write a cover letter</div>
+      </div>
+    </div>
+
+    <!-- Messages container -->
+    <div class="messages" id="messages" style="display: none;"></div>
+
+    <!-- Input area -->
+    <div class="input-area">
+      <div class="input-wrapper">
+        <textarea
+          id="messageInput"
+          placeholder="Message AI... (Enter to send, Shift+Enter for new line)"
+          rows="1"
+        ></textarea>
+        <button class="send-btn" id="sendBtn" title="Send message">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+          </svg>
+        </button>
+      </div>
+      <div class="input-hint">Powered by Claude · Press Enter to send</div>
+    </div>
+  </main>
+
+  <script src="/static/js/chat.js"></script>
+</body>
+</html>
